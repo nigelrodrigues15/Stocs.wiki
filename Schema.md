@@ -15,9 +15,15 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
+# Portfolio:
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Column Name  | Data Type  | Details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed, foreign key  |
+| company_stock_symbol  | string  | not null  |
+| stock_price_at_purchase  | float  | not null  |
+| num_shares_purchased  | integer  | not null  |
+| current_balance  | float  | not null  |
+|  created_at | datetime  | not null  |
+|  updated_at | datetime  | not null  |
