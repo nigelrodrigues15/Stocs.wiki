@@ -1,47 +1,32 @@
 ```javascript
 {
   entities: {
-    chirps: {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        author_id: 11
-      }
-    },
-    likes: {
-      1: {
-        id: 1,
-        chirp_id: 2,
-        user_id: 11
-      },
-      2: {
-        id: 2,
-        chirp_id: 1,
-        user_id: 11
-      }
-    },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        chirpIds: [1, 3]
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      1: {
+        id: 1,
+        username: "username1",
+        session_token: "session1",
+        portfolioIds: [1]
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        chirpIds: [2]
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+      id: 2,
+      username: "username2",
+      session_token: "session2",
+      portfolioIds: [2]
+      }
+    },
+    portfolio: {
+      1: {
+        id: 1,
+        num_shares_purchased: 2,
+        stock_price_at_purchase: 11,
+        current_balance: 20
+      },
+      2: {
+        id: 2,
+        num_shares_purchased: 5,
+        stock_price_at_purchase: 21,
+        current_balance: 12
       }
     }
   },
@@ -50,8 +35,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }
 ```
