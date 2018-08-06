@@ -17,7 +17,7 @@ The following routes, defined in App, will render components between NavBar and 
 * /signup
 * * SessionForm
 * /users/:userId
-PortfolioIndex
-PortfolioIndexItem
-/portfolio/new
-PortfolioForm
+* * PortfolioIndex
+* * PortfolioIndexItem
+* /portfolio/new
+* * PortfolioForm
