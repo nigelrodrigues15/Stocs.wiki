@@ -27,3 +27,9 @@
 | current_balance  | float  | not null  |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  | not null  |
+
+
+Edit for later: Portfolio table to be split into 3 tables:
+Company (with id, and stock_symbol)
+Trade (with id, user_id, company_id, stock_price_at_purchase, num_shares_purchase, portfolio_id)
+Portfolio (with id, user_id, current_balance)
