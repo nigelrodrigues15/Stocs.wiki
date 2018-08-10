@@ -2,7 +2,7 @@
 
 | Column Name  | Data Type  | Details  |
 |---|---|---|
-|  id | integer  | not null, primary key  |
+|  `id` | integer  | not null, primary key  |
 | `fname`  | string  | not null  |
 | `lname`  | string  | not null  |
 | `username`  |  string | not null, indexed, unique  |
