@@ -29,6 +29,7 @@
 |  `updated_at` | datetime  | not null  |
 
 * index on `symbol`, unique: true
+* index on `name`, unique: true
 
 # `Watchlist:`
 
