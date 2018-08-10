@@ -21,10 +21,10 @@
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
 | `symbol`  | string  | not null  |
-| `last_price`  | float  | not null  |
+| `lastsale`  | float  | not null  |
 | `name`  | string  | not null  |
-| `description`  | string  |  |
-| `ceo`  | string  |  |
+| `sector`  | string  |  |
+| `industry`  | string  |  |
 |  `created_at` | datetime  | not null  |
 |  `updated_at` | datetime  | not null  |
 
