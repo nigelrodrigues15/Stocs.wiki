@@ -1,6 +1,6 @@
 # Welcome to the RobinHood-Clone wiki!
 
-**  [Live Page](https://stocs.herokuapp.com/#/)**
+*  [Live Page](https://stocs.herokuapp.com/#/)
 
 * [MVP List](https://github.com/nigelrodrigues15/RobinHood-Clone/wiki/MVP-List)
 * [Database Schema](https://github.com/nigelrodrigues15/RobinHood-Clone/wiki/Database-Schema)
