@@ -15,21 +15,33 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
-# Portfolio:
+# Company:
 
 | Column Name  | Data Type  | Details  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed, foreign key  |
-| company_stock_symbol  | string  | not null  |
-| stock_price_at_purchase  | float  | not null  |
-| num_shares_purchased  | integer  | not null  |
-| current_balance  | float  | not null  |
+| symbol  | string  | not null  |
+| last_price  | float  | not null  |
+| name  | string  | not null  |
+| description  | string  |  |
+| ceo  | string  |  |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  | not null  |
 
+* index on symbol, unique: true
 
-Edit for later: Portfolio table to be split into 3 tables:
-* Company (with id, and stock_symbol)
+# Watchlist:
+
+| Column Name  | Data Type  | Details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, foreign key  |
+| company_id  | integer  | not null, foreign key  |
+|  created_at | datetime  | not null  |
+|  updated_at | datetime  | not null  |
+
+* index on user_id, unique: true
+* index on company_id, unique: true
+
+Bonus Option for later
 * Trade (with id, user_id, company_id, stock_price_at_purchase, num_shares_purchase, portfolio_id)
-* Portfolio (with id, user_id, current_balance)
