@@ -1,20 +1,28 @@
 1. Dashboard + Portfolio
 * User has a private dashboard with private portfolio's and watchlist stocks
+* User can add/delete watchlist company stock
+* User can view watchlist on dashboard
 
 2. Asset/Stock Detail
 * User can view specific company's stock prices
+* Stock information includes price history, description, industry
 
 3. Watchlist
-* User can bookmark specific company's
+* User can bookmark specific company'sstock
+* User can follow or unfollow a stok
 
 4. Asset/Stock Search
 * User can search for a specific company's stock
+* Dropdown to suggest related stocks
 
 5. User Auth
-* User can login/signup
+* User can login/signup/logout
+* Users can use a demo login to try the site
 
 6. Heroku
 * App uploaded to Heroku
+* Link to Heroku live page on home wiki
 
 7. Production README
-* There is a production readme
+* There is a production README
+* There is sufficient information
