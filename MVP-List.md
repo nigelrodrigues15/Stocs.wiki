@@ -10,7 +10,7 @@ Time estimate: 2 days
 Time estimate: 1 day
 
 # 3. Watchlist
-* User can bookmark specific company'sstock
+* User can bookmark specific company's stock
 * User can follow or unfollow a stok
 Time estimate: 1 day
 
